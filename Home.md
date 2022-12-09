@@ -1,1 +1,1 @@
-hot-deal-moa 프로젝트 관련 문서
+* hot-deal-moa 프로젝트에 관한 문서
